@@ -5,6 +5,8 @@ import Tags from "./Tags.js"
 
 const envSchema = z.object({
     NODE_ENV: z.enum(["PROD", "DEV"]).optional(),
+    DISCORD_TOKEN: z.string().optional(),
+    DISCORD_CLIENT_ID: z.string().optional()
 })
 
 const envParsed = envSchema.safeParse(process.env)
